@@ -12,11 +12,8 @@ import java.util.logging.Logger;
 
 public class DrawPanel extends JPanel {
     private static final Logger log = Logger.getLogger(DrawPanel.class.getName());
-
     static Map<String, String> config = Settings.loadConfig("application.properties");
-
     private Color penColor = parseColor(config.getOrDefault("pen.color", "RED"));
-
     private BufferedImage canvas;
     private int lastX, lastY;
 
