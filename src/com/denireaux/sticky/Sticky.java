@@ -20,6 +20,8 @@ public class Sticky {
     final static String WINDOW_TITLE = config.get("window.title");
     final static String FONT_FAMILY = config.get("font.family");
     final static boolean LINE_IS_WRAPPED = Boolean.parseBoolean(config.get("line.is-wrapped"));
+    final static String PEN_COLOR = config.get("pen.color");
+
 
     static DrawPanel drawPanel;
     static boolean drawMode = false;
